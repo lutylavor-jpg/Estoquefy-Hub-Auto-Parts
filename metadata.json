@@ -1,0 +1,7 @@
+{
+  "name": "Estoquefy - Centro de Autopeças",
+  "description": "Uma página de destino moderna para intermediação de estoques de autopeças originais, com gestão de planilhas e painel administrativo.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
